@@ -1,0 +1,12 @@
+[Unit]
+Description=AMD GPU Fan Control Service
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/amdgpu-fan
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=multi-user.target

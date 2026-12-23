@@ -1,0 +1,7 @@
+<openbox_menu>
+<menu id="root-menu">
+  <item label="Exit">
+    <action name="Exit" />
+  </item>
+
+</openbox_menu>

@@ -1,0 +1,22 @@
+X Kernel module for battery (test dtoverlay first: pins may have wrong active polarity)
+X 7.3 kernel upgrade (patched, custom kernel image name)
+X Bootrom upgrade (one with s2ram support; need at least 12-15-2026 eeprom but that has unimplemented usb boot support)
+X bootrom config patches
+X AMDGPU fan carryover
+X Fix steam shortcut
+
+- Test new kernel and fix drm support for gamescope (right now uses labwc; waiting for mesa support)
+- Need power button support
+
+PATCHES FOR KERNEL:
+clone clean 7.x.y tree
+apply the yanghaku TTM patch
+use the 2712 defconfig
+enable CONFIG_NTSYNC=y, CONFIG_AMDGPU=m (and enable support for SI/CK and DCN for SI)
+set page size to 4k and virtual address space to 48b
+
+compile and ready to go!
+
+for Lethal Company specifically add
+FEX_MONOHACKS=0
+to launch config and use Proton Experimental and everything else should JUST WORK:tm:

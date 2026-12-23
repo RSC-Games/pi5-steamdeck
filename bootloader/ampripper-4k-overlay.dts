@@ -1,0 +1,41 @@
+/dts-v1/;
+/plugin/;
+
+// NOTE: file mostly written by Gemini (didn't want to spend like a week learning device trees when 
+// there's plenty else that needs to be done on this project still)
+// 1 is GPIO_ACTIVE_LOW (too lazy to set up the c preprocessor)
+// 0 is GPIO_ACTIVE_HIGH
+
+/ {
+	compatible = "brcm,bcm2712";
+
+	fragment@0 {
+		target-path = "/";
+		__overlay__ {
+			usb_charger: gpio-charger {
+				compatible = "gpio-charger";
+				charger-type = "usb-dcp";
+
+				// TODO: connect to charge status led
+				gpios = <&rp1_gpio 17 0>;
+
+				charge-status-gpios = <&rp1_gpio 27 0>; // TODO: connect to vbus via resistor ladder
+			};
+		};
+	};
+
+	fragment@1 {
+		target = <&i2c1>;
+		__overlay__ {
+			#address-cells = <1>;
+			#size-cells = <0>;
+			status = "okay";
+
+			max17048@36 {
+				compatible = "maxim,max17048";
+				reg = <0x36>;
+				power-supplies = <&usb_charger>;
+			};
+		};
+	};
+};

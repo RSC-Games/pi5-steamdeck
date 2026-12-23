@@ -1,0 +1,5 @@
+#!/bin/bash
+
+labwc -C ~/.config/labwc -S gamescope-session
+#labwc-pi -C ~/.config/labwc -s firefox
+labwc-pi

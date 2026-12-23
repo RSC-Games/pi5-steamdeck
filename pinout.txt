@@ -1,0 +1,8 @@
+Expected Pinout (pi side):
+
+I2C: GPIO2+3 (for state of charge)
+charging_status: GPIO17
+plugged_in_status: GPIO27
+
+volume_up: GPIO20
+volume_down: GPIO21

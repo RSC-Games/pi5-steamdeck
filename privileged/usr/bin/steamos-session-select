@@ -1,0 +1,8 @@
+#!/bin/bash
+
+# Shutting down Steam will return to the terminal, 
+# desktop environment or the login screen (display manager)
+# depending on where Steam was launched.
+echo "Shutting down steam for desktop!"
+/home/system/.local/share/Steam/steamrtarm64/steam -shutdown
+killall gamescope

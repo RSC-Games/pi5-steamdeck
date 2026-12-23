@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<openbox_config xmlns="http://openbox.org/3.4/rc">
+  <touch deviceName="ILITEK       ILITEK-TOUCH (USB 1-1)" mapToOutput="HDMI-A-1" mouseEmulation="no"/>
+
+  <focus>
+    <raiseOnFocus> yes </raiseOnFocus>
+  </focus>
+
+  <keybind key="A-W-h">
+    <action name="HideCursor"/>
+    <action name="WarpCursor" x="-1" y="-1" />
+  </keybind>
+</openbox_config>
