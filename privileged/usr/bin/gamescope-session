@@ -26,6 +26,6 @@ fi
 
 gamescope -f --backend sdl --default-touch-mode 4 -w 1024 -h 600 -W 1024 -H 600 \
     $MANGOAPP_FLAG \
-    -e -- ~/.local/share/Steam/steamrtarm64/steam -steamdeck -steamos3
+    -e -- ~/.local/share/Steam/steamrtarm64/steam -steamdeck -steamos3 -gamepadui
 # GAMESCOPE DOES NOT WORK CURRENTLY!!!
 #~/.local/share/Steam/steamrtarm64/steam -steamdeck -steamos3 -gamepadui
